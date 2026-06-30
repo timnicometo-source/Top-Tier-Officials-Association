@@ -1,0 +1,17 @@
+BRANDING NOTES
+Top Tier Officials Association
+
+This mockup uses generated placeholder SVG assets so no outside photos or logos are required.
+
+Recommended next steps before showing or finalizing:
+1. Generate a better logo using the prompt in ai-prompts.txt.
+2. Generate 1 homepage hero image and 2 supporting images.
+3. Replace files in assets/images/ while keeping the same filenames, or update the image paths in the HTML.
+4. Remove any AI image that accidentally resembles a real team, school, league, photographer's work, or existing association logo.
+5. Have the association approve all final imagery before launch.
+
+Placeholder files included:
+- assets/images/generated-logo-placeholder.svg
+- assets/images/generated-hero-placeholder.svg
+- assets/images/generated-training-placeholder.svg
+- assets/images/generated-resources-placeholder.svg

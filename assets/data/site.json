@@ -1,0 +1,27 @@
+{
+  "organizationName": "Top Tier Officials Association",
+  "shortName": "Top Tier",
+  "location": "North Metro, West Metro, Northwest, North Central",
+  "sports": [
+    "Basketball",
+    "Baseball",
+    "Softball",
+    "Football"
+  ],
+  "currentWebsite": "",
+  "facebookUrl": "",
+  "aiAssets": {
+    "logoStyle": "state",
+    "photoStyle": "field-court",
+    "imageTone": "community-focused",
+    "symbolIdeas": "multi-sport stripes, whistle, Minnesota outline",
+    "useMinnesotaIdentity": true,
+    "includeGeneratedPlaceholders": true
+  },
+  "designVariation": "Bold Stripe",
+  "generatedAt": "2026-06-30T19:17:54.209Z",
+  "notes": {
+    "privateSalesNote": "Multi-sport associations have a lot of moving parts: schedules, assignor contacts, rules resources, dues, meeting dates, and new official information.",
+    "homepageWelcomeMessage": "Connecting officials across Central Minnesota with sport-specific resources, meeting information, training updates, and association news."
+  }
+}

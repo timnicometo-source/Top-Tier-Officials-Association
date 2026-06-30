@@ -1,0 +1,27 @@
+AI BRAND & IMAGE PROMPTS
+Generated for: Top Tier Officials Association
+Location/region: North Metro, West Metro, Northwest, North Central
+Sports: Basketball, Baseball, Softball, Football
+Primary color: #26364f
+Accent color: #7aa2c7
+Logo style: state
+Photo/hero style: field-court
+Tone: community-focused
+
+IMPORTANT USE NOTE
+These prompts are intended to create original concept assets for a private website mockup. Before final launch, have the association approve the logo/images or replace them with organization-provided assets.
+
+1) LOGO PROMPT
+Create an original state logo concept for Top Tier Officials Association, an officials association serving North Metro, West Metro, Northwest, North Central. The logo should feel community-focused, credible, athletic, and appropriate for a real association website. Use a palette inspired by #26364f and #7aa2c7. Incorporate or consider these visual ideas: multi-sport stripes, whistle, Minnesota outline. Include a subtle Minnesota or southern Minnesota identity cue, but avoid making it look like a government seal unless requested. Avoid copyrighted team logos, league marks, school logos, MSHSL marks, or any existing association identity. Make the logo clean, simple, readable at small sizes, and suitable for a website header.
+
+2) WEBSITE HERO IMAGE PROMPT
+Create an original wide website hero image for Top Tier Officials Association. Show field court for Basketball, Baseball, Softball, Football officials in a community-focused, realistic, community-oriented style. The image should work as a homepage banner with open space for text, natural lighting, and no readable brand names, school logos, team logos, or real people who appear identifiable. Use subtle colors that pair well with #26364f and #7aa2c7.
+
+3) TRAINING / MEETING SUPPORT IMAGE PROMPT
+Create an original website support image showing officials gathered for training, rules discussion, or a preseason association meeting. The scene should feel professional and local, with notebooks, rulebooks, whistles, or sport-neutral officiating details. Avoid any copyrighted logos, school branding, or identifiable real people.
+
+4) SPORT-SPECIFIC IMAGE PROMPT
+Create an original website image representing Basketball, Baseball, Softball, Football officiating in North Metro, West Metro, Northwest, North Central. Focus on the role of the officials, preparation, confidence, and service to school athletics. Keep it polished and realistic, suitable for a public association website.
+
+5) OPTIONAL ABSTRACT BACKGROUND PROMPT
+Create a clean abstract sports-officiating background using stripes, court/field lines, whistle-inspired curves, and a refined #26364f/#7aa2c7 palette. It should feel modern, not flashy, and should work behind website section headers.
